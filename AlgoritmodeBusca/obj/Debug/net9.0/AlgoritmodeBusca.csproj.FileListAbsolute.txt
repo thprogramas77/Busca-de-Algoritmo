@@ -1,0 +1,14 @@
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\bin\Debug\net9.0\AlgoritmodeBusca.exe
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\bin\Debug\net9.0\AlgoritmodeBusca.deps.json
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\bin\Debug\net9.0\AlgoritmodeBusca.runtimeconfig.json
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\bin\Debug\net9.0\AlgoritmodeBusca.dll
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\bin\Debug\net9.0\AlgoritmodeBusca.pdb
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.AssemblyInfoInputs.cache
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.AssemblyInfo.cs
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.csproj.CoreCompileInputs.cache
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.dll
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\refint\AlgoritmodeBusca.dll
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.pdb
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\AlgoritmodeBusca.genruntimeconfig.cache
+C:\Users\427869\Desktop\Algoritmo de Busca\AlgoritmodeBusca\obj\Debug\net9.0\ref\AlgoritmodeBusca.dll
